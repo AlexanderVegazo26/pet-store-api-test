@@ -18,7 +18,7 @@ export const petSchema = z.object({
   category: categorySchema.optional(),
   photoUrls: z.array(z.string()),
   tags: z.array(tagSchema).optional(),
-  status: z.nativeEnum(PetStatus).optional(),
+  status: z.enum(PetStatus).optional(),
 });
 
 
@@ -40,7 +40,7 @@ export const createPetRequestSchema = petSchema.omit({ id: true });
 export const updatePetRequestSchema = petSchema;
 
 export const findByStatusRequestSchema = z.object({
-  status: z.nativeEnum(PetStatus),
+  status: z.enum(PetStatus),
 });
 
 export const createPetResponseSchema = z.discriminatedUnion("success", [

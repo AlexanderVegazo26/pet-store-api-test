@@ -10,7 +10,7 @@ export const userSchema = z.object({
   email: z.string().email(),
   password: z.string(),
   phone: z.string().optional(),
-  userStatus: z.nativeEnum(UserStatus),
+  userStatus: z.enum(UserStatus),
 });
 
 

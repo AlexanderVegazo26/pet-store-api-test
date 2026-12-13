@@ -7,7 +7,7 @@ export const orderSchema = z.object({
   petId: z.number(),
   quantity: z.number(),
   shipDate: z.string().optional(),
-  status: z.nativeEnum(OrderStatus),
+  status: z.enum(OrderStatus),
   complete: z.boolean().optional()
 });
 

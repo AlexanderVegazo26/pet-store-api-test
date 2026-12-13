@@ -1,21 +1,20 @@
 {
   "compilerOptions": {
-    "baseUrl": "./",
     "outDir": "target",
     "paths": {
-      "@test/*": ["src/test/*"],
-      "@scenarios/*": ["src/scenarios/*"],
-      "@utils/*": ["src/utils/*"],
-      "@schemas/*": ["src/utils/schemas/*"],
-      "@config/*": ["src/utils/config/*"],
-      "@data/*": ["src/utils/data/*"],
-      "@helpers/*": ["src/utils/helpers/*"],
-      "@enums/*": ["src/utils/enums/*"]
+      "@test/*": ["./src/test/*"],
+      "@scenarios/*": ["./src/scenarios/*"],
+      "@utils/*": ["./src/utils/*"],
+      "@schemas/*": ["./src/utils/schemas/*"],
+      "@config/*": ["./src/utils/config/*"],
+      "@data/*": ["./src/utils/data/*"],
+      "@helpers/*": ["./src/utils/helpers/*"],
+      "@enums/*": ["./src/utils/enums/*"]
     },
     "lib": ["es2021", "dom"],
     "target": "es2021",
     "module": "ES2020",
-    "moduleResolution": "Node",
+    "moduleResolution": "Bundler",
     "resolveJsonModule": true,
     "esModuleInterop": true,
     "strict": true,
